@@ -1,154 +1,228 @@
-/* Individualmente em cada classe */
-* {
-    box-sizing: border-box;
+
+body {
+  background-color: #000000; 
+  color: #f0f6fc;           
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-body{
-    margin: 0;
-
-    background-color: #f4f7fb;
-    color: #1f2937;
-
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
-    line-height: 1.6;
+.texto-azul {
+color: #3b82f6;
 }
 
-h1, h2, h3{
-    color: #123a63;
+.cabecalho {
+background-color: #0d1117;
+border-bottom: 1px solid #30363d;
 }
 
-h1{
-    font-size: 38px;
-    margin-bottom: 10px;
+.logo {
+font-size: 25px;
+font-weight: bold;
+color: #f0f6fc;
+text-decoration: none;
+text-shadow: 5px 10px 10px blue;
 }
 
-h2{
-    font-size: 26px;
+.link-menu {
+color: #8b949e;
+text-decoration: none;
+font-weight: 500;
 }
 
-h3{
-    font-size: 20px;
+.link-menu:hover {
+color: #ffffff;
 }
 
-a{
-    color: #1d4ed8;
+.botao-github-topo {
+color: #f0f6fc;
+background-color: #161b22;
+border: 1px solid #30363d;
+padding: 6px 14px;
+border-radius: 6px;
+text-decoration: none;
+font-size: 0.9rem;
 }
 
-
-
-.container{
-    width: 90%;
-    max-width: 1000px;
-
-    margin: 0 auto;
-}
-
-.cabecalho{
-    background-color: #123a63;
-    color: white;
-
-    padding: 30px 0;
-}
-
-.cabecalho h1{
-    color: rgb(77, 160, 211);
-}
-
-.etiqueta{
-    margin-bottom: 5px;
-
-    color: #6c8eea;
-
-    font-size: 14px;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-.subtitulo{
-    max-width: 700px;
+.botao-github-topo:hover {
+border-color: #3b82f6;
+color: #ffffff;
 }
 
 
-.menu-lista{
-    margin: 20px 0 0;
-    padding: 0;
-
-    list-style: none;
+.secao-inicio {
+padding: 80px 0;
 }
 
-.menu-lista li{
-    display: inline-block;
-
-    margin-right: 8px;
-    margin-bottom: 8px;
+.etiqueta-curso {
+background-color: #161b22;
+color: #3b82f6;
+border: 1px solid #3b82f6;
+padding: 6px 14px;
+border-radius: 20px;
+font-size: 0.85rem;
+font-weight: bold;
 }
 
-.menu-link{
-    display: inline-block;
-
-    padding: 8px 12px;
-
-    background-color: #5bb9c4;
-    color: #16385a;
-
-    border: 1px solid rgb(149, 227, 255);
-    border-radius: 5px;
-
-    text-decoration: none;
+.titulo-principal {
+font-size: 3.2rem;
+font-weight: bold;
 }
 
-.secao{
-    padding: 72px 0;
-
+.descricao-principal {
+font-size: 1.2rem;
+color: #8b949e;
 }
 
-.titulo-secao{
-    margin-bottom: 32px;
-    padding-left: 12px;
-
-    border-left: 5px solid #1d4ed8;
-    border-radius: 5px;
+.botao-azul {
+background-color: #3b82f6;
+color: #ffffff;
+padding: 12px 24px;
+border-radius: 8px;
+text-decoration: none;
+font-weight: bold;
 }
 
-.grade-cards{
-    display: grid;
-    gap: 26px;
-}
-.card{
-    
-    padding: 24px;
-    background-color: #ffffff;
-    border: 1px solid #ffff55;
-    border-radius: 10px;
-    box-shadow: 0 10px 30px rgba(214, 233, 52, 0.4);
+.botao-azul:hover {
+background-color: #2563eb;
+color: #ffffff;
 }
 
-.lista-tecnologias{
-    list-style: none;
-    padding: 0;
-    margin: 0;
+.botao-escuro {
+background-color: #161b22;
+color: #f0f6fc;
+border: 1px solid #30363d;
+padding: 12px 20px;
+border-radius: 8px;
+text-decoration: none;
 }
 
-.lista-tecnologias li{
-    padding: 10px 14px;
-    background-color: #5c7107;
-    display: inline-block;
-    border: 1px solid #fdfd3bea;
-    border-radius: 999px;
+.botao-escuro:hover {
+border-color: #8b949e;
+color: #ffffff;
 }
 
-.rodape{
-    margin-top: 40px;
-    padding: 25px;
-    background-color: #0d3d6c;
 
-    text-align: center;
+.moldura-foto {
+width: 460px;
+height: 520px;
+border-radius: 16px;
+overflow: hidden;
+box-shadow: 10px 8px 40px #0050ab;
 }
- 
-.rodape p{
-    color: white;
+
+.foto-perfil {
+width: 100%;
+height: 100%;
+object-fit: cover;
 }
-.rodape a{
-    color: #3d62f9;
+
+.faixa-informativa {
+background-color: #161b22;
+border-top: 1px solid #30363d;
+border-bottom: 1px solid #30363d;
+padding: 16px 0;
+color: #8b949e;
+font-size: 0.9rem;
+}
+
+
+.secao-padrao {
+padding: 70px 0;
+}
+
+.fundo-cartao {
+background-color: #161b22;
+border-top: 1px solid #30363d;
+border-bottom: 1px solid #30363d;
+}
+
+.numero-secao {
+color: #3b82f6;
+font-weight: bold;
+font-size: 0.9rem;
+}
+
+.titulo-secao {
+font-size: 2rem;
+font-weight: bold;
+margin-bottom: 15px;
+}
+
+.texto-cinza {
+color: #8b949e;
+font-size: 1.1rem;
+}
+
+
+.cartao-projeto {
+background-color: #0d1117;
+border: 1px solid #30363d;
+border-radius: 12px;
+padding: 25px;
+height: 100%;
+}
+
+.cartao-projeto:hover {
+border-color: #3b82f6;
+}
+
+.tag-tecnologia {
+font-size: 0.85rem;
+color: #3b82f6;
+font-weight: bold;
+}
+
+.link-projeto {
+color: #f0f6fc;
+text-decoration: none;
+font-weight: bold;
+}
+
+.link-projeto:hover {
+color: #3b82f6;
+}
+
+
+.cartao-contato {
+display: flex;
+align-items: center;
+gap: 15px;
+background-color: #161b22;
+border: 1px solid #30363d;
+padding: 15px 20px;
+border-radius: 10px;
+text-decoration: none;
+color: #f0f6fc;
+}
+
+.cartao-contato:hover {
+border-color: #3b82f6;
+color: #ffffff;
+}
+
+.icone-contato {
+width: 40px;
+height: 40px;
+background-color: #0d1117;
+color: #3b82f6;
+border-radius: 8px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 1.2rem;
+}
+
+
+.rodape {
+background-color: #161b22;
+border-top: 1px solid #30363d;
+}
+
+.link-rodape {
+color: #8b949e;
+text-decoration: none;
+font-size: 0.9rem;
+}
+
+.link-rodape:hover {
+color: #ffffff;
 }
