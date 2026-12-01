@@ -1,228 +1,208 @@
-
 body {
-  background-color: #000000; 
-  color: #f0f6fc;           
+  background-color: #420c14; /* Bordô principal */
+  color: #F9F5F0;            /* Off-white para leitura confortável */
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.texto-azul {
-color: #3b82f6;
+.texto-mostarda {
+  color: #E0A526;
 }
 
 .cabecalho {
-background-color: #0d1117;
-border-bottom: 1px solid #30363d;
+  background-color: #2B070C;
+  border-bottom: 1px solid #6B1723;
 }
 
 .logo {
-font-size: 25px;
-font-weight: bold;
-color: #f0f6fc;
-text-decoration: none;
-text-shadow: 5px 10px 10px blue;
+  font-size: 25px;
+  font-weight: bold;
+  color: #F9F5F0;
+  text-decoration: none;
+  text-shadow: 2px 4px 12px rgba(224, 165, 38, 0.35); 
 }
 
 .link-menu {
-color: #8b949e;
-text-decoration: none;
-font-weight: 500;
+  color: #E6D5C3;
+  text-decoration: none;
+  font-weight: 500;
 }
 
 .link-menu:hover {
-color: #ffffff;
+  color: #E0A526;
 }
-
-.botao-github-topo {
-color: #f0f6fc;
-background-color: #161b22;
-border: 1px solid #30363d;
-padding: 6px 14px;
-border-radius: 6px;
-text-decoration: none;
-font-size: 0.9rem;
-}
-
-.botao-github-topo:hover {
-border-color: #3b82f6;
-color: #ffffff;
-}
-
 
 .secao-inicio {
-padding: 80px 0;
+  padding: 80px 0;
 }
 
 .etiqueta-curso {
-background-color: #161b22;
-color: #3b82f6;
-border: 1px solid #3b82f6;
-padding: 6px 14px;
-border-radius: 20px;
-font-size: 0.85rem;
-font-weight: bold;
+  background-color: #56101B;
+  color: #F7E39C;
+  border: 1px solid #E0A526;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
 }
 
 .titulo-principal {
-font-size: 3.2rem;
-font-weight: bold;
+  font-size: 4.8rem;
+  font-weight: bold;
 }
 
 .descricao-principal {
-font-size: 1.2rem;
-color: #8b949e;
+  font-size: 1.2rem;
+  color: #E6D5C3;
 }
 
 .botao-azul {
-background-color: #3b82f6;
-color: #ffffff;
-padding: 12px 24px;
-border-radius: 8px;
-text-decoration: none;
-font-weight: bold;
+  background-color: #E0A526;
+  color: #2B070C;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
 }
 
 .botao-azul:hover {
-background-color: #2563eb;
-color: #ffffff;
+  background-color: #F7C95B;
+  color: #2B070C;
 }
 
 .botao-escuro {
-background-color: #161b22;
-color: #f0f6fc;
-border: 1px solid #30363d;
-padding: 12px 20px;
-border-radius: 8px;
-text-decoration: none;
+  background-color: #2B070C;
+  color: #F9F5F0;
+  border: 1px solid #7A1C2A;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
 }
 
 .botao-escuro:hover {
-border-color: #8b949e;
-color: #ffffff;
+  border-color: #E0A526;
+  color: #E0A526;
 }
-
-
-.moldura-foto {
-width: 460px;
-height: 520px;
-border-radius: 16px;
-overflow: hidden;
-box-shadow: 10px 8px 40px #0050ab;
+.foto {
+  width: 480px;
+  height: 540px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid #7A1C2A;
+  box-shadow: 10px 20px 40px rgba(224, 165, 38, 0.25); 
 }
 
 .foto-perfil {
-width: 100%;
-height: 100%;
-object-fit: cover;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .faixa-informativa {
-background-color: #161b22;
-border-top: 1px solid #30363d;
-border-bottom: 1px solid #30363d;
-padding: 16px 0;
-color: #8b949e;
-font-size: 0.9rem;
+  background-color: #2B070C;
+  border-top: 1px solid #6B1723;
+  border-bottom: 1px solid #6B1723;
+  padding: 16px 0;
+  color: #E6D5C3;
+  font-size: 0.9rem;
 }
 
-
 .secao-padrao {
-padding: 70px 0;
+  padding: 70px 0;
 }
 
 .fundo-cartao {
-background-color: #161b22;
-border-top: 1px solid #30363d;
-border-bottom: 1px solid #30363d;
+  background-color: #330910; 
+  border-top: 1px solid #6B1723;
+  border-bottom: 1px solid #6B1723;
 }
 
 .numero-secao {
-color: #3b82f6;
-font-weight: bold;
-font-size: 0.9rem;
+  color: #E0A526;
+  font-weight: bold;
+  font-size: 0.9rem;
 }
 
 .titulo-secao {
-font-size: 2rem;
-font-weight: bold;
-margin-bottom: 15px;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
 }
 
 .texto-cinza {
-color: #8b949e;
-font-size: 1.1rem;
+  color: #F9F5F0;
+  font-size: 1.1rem;
 }
 
-
 .cartao-projeto {
-background-color: #0d1117;
-border: 1px solid #30363d;
-border-radius: 12px;
-padding: 25px;
-height: 100%;
+  background-color: #56101B; 
+  border: 1px solid #7A1C2A;
+  border-radius: 12px;
+  padding: 25px;
+  height: 100%;
 }
 
 .cartao-projeto:hover {
-border-color: #3b82f6;
+  border-color: #E0A526;
 }
 
 .tag-tecnologia {
-font-size: 0.85rem;
-color: #3b82f6;
-font-weight: bold;
+  font-size: 0.85rem;
+  color: #FF6B6B;
+  font-weight: bold;
 }
 
 .link-projeto {
-color: #f0f6fc;
-text-decoration: none;
-font-weight: bold;
+  color: #F9F5F0;
+  text-decoration: none;
+  font-weight: bold;
 }
 
 .link-projeto:hover {
-color: #3b82f6;
+  color: #E0A526;
 }
 
-
+/* Contato */
 .cartao-contato {
-display: flex;
-align-items: center;
-gap: 15px;
-background-color: #161b22;
-border: 1px solid #30363d;
-padding: 15px 20px;
-border-radius: 10px;
-text-decoration: none;
-color: #f0f6fc;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: #56101B;
+  border: 1px solid #7A1C2A;
+  padding: 15px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #F9F5F0;
 }
 
 .cartao-contato:hover {
-border-color: #3b82f6;
-color: #ffffff;
+  border-color: #E0A526;
+  color: #F9F5F0;
 }
 
 .icone-contato {
-width: 40px;
-height: 40px;
-background-color: #0d1117;
-color: #3b82f6;
-border-radius: 8px;
-display: flex;
-align-items: center;
-justify-content: center;
-font-size: 1.2rem;
+  width: 40px;
+  height: 40px;
+  background-color: #2B070C;
+  color: #E0A526;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
 }
 
-
+/* Rodapé */
 .rodape {
-background-color: #161b22;
-border-top: 1px solid #30363d;
+  background-color: #2B070C;
+  border-top: 1px solid #6B1723;
 }
 
 .link-rodape {
-color: #8b949e;
-text-decoration: none;
-font-size: 0.9rem;
+  color: #E6D5C3;
+  text-decoration: none;
+  font-size: 0.9rem;
 }
 
 .link-rodape:hover {
-color: #ffffff;
+  color: #E0A526;
 }
